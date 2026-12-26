@@ -29,8 +29,7 @@ window.SITE = {
       links: [
         { label: "Google Scholar", url: "https://scholar.google.com.tw/citations?hl=zh-TW&user=J8AfVeoAAAAJ&view_op=list_works&sortby=pubdate" },
         { label: "LinkedIn", url: "https://www.linkedin.com/in/jun-en-ding-3b9b711bb/" },
-        { label: "Twitter", url: "https://twitter.com/CYh4lhDXrLDakuk" },
-        { label: "Facebook", url: "https://www.facebook.com/profile.php?id=100000225108892" }
+        { label: "Twitter", url: "https://twitter.com/CYh4lhDXrLDakuk" }
       ] },
 
     { type: "publications", id: "publications", nav: "Publications", title: "Publications",
