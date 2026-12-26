@@ -19,7 +19,7 @@ window.SITE = {
       portrait: "940248_631936.jpeg",
       logo: "601871_685243.png", logoAlt: "AI Neuroimaging and Healthcare Lab",
       background: "media/hero.mp4", poster: "media/hero.jpg",
-      heading: "Research interests",
+      heading: "About Me",
       text: [
         "I am a <b>Postdoctoral Research Fellow at Harvard Medical School and Brigham and Women's Hospital (BWH)</b>. I completed my Ph.D. in Systems Engineering at <a href='https://www.stevens.edu/'>Stevens Institute of Technology</a>, advised by Prof. <a href='https://scholar.google.com/citations?hl=en&user=HVZdbX0AAAAJ&view_op=list_works&sortby=pubdate'>Feng Liu</a>.",
         "I work on <b>AI for computational neuroscience and healthcare</b>: multimodal learning for neuroimaging, large language models for diagnosing neurological disease, and intelligent clinical decision support. My aim is trustworthy AI that can be used in the clinic to improve patient outcomes.",
